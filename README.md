@@ -54,6 +54,7 @@ Aplikasi memenuhi seluruh rubrik UTS: **SplashScreen** 3 detik, navigasi dua ara
 - **Pill badge** status Admin/User dengan warna berbeda (biru vs amber)
 - **Kartu tiket** dengan badge status *Diproses* / *Menunggu Verifikasi* berwarna
 - **Input field** dengan state focused (garis tepi navy menebal saat aktif)
+- **Ikon pada field** (user, kunci), **tombol mata** tampil/sembunyikan password, dan Spinner dengan petunjuk *Pilih status*
 
 ---
 
@@ -79,7 +80,7 @@ HelpdeskKampus/
 └── app/
     ├── build.gradle
     └── src/
-        ├── androidTest/.../LoginFlowTest.java      ← uji Espresso (4 skenario)
+        ├── androidTest/.../LoginFlowTest.java      ← uji Espresso (5 skenario)
         └── main/
             ├── AndroidManifest.xml
             ├── java/id/ac/unsia/helpdeskkampus/
@@ -125,11 +126,12 @@ HelpdeskKampus/
 
 ### 🧪 Menjalankan Uji Espresso
 
-`app/src/androidTest/.../LoginFlowTest.java` berisi 4 skenario uji otomatis:
+`app/src/androidTest/.../LoginFlowTest.java` berisi 5 skenario uji otomatis:
 
 1. ✅ Login Admin → nama & status tampil di Dashboard
 2. ✅ Login User → fitur Admin disembunyikan
 3. ✅ Status salah → tetap di halaman Login
+3b. ✅ Status belum dipilih ("Pilih status") → ditolak
 4. ✅ Tombol Register → tidak melakukan apa pun
 
 Klik kanan file → **Run 'LoginFlowTest'** saat emulator/HP tersambung.

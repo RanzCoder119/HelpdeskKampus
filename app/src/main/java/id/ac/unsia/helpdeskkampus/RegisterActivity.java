@@ -1,9 +1,9 @@
 package id.ac.unsia.helpdeskkampus;
 
 import android.os.Bundle;
-import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
@@ -22,13 +22,8 @@ public class RegisterActivity extends AppCompatActivity {
         Button btnReset = findViewById(R.id.btn_reg_reset);
         TextView tvToLogin = findViewById(R.id.tv_to_login);
 
-        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(
-                this,
-                R.array.status_array,
-                android.R.layout.simple_spinner_item
-        );
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
-        spStatus.setAdapter(adapter);
+        FormHelper.pasangSpinnerStatus(this, spStatus);
+        FormHelper.pasangTombolMata(etPassword, (ImageView) findViewById(R.id.iv_toggle_password));
 
         // Sesuai instruksi tugas: tombol Register tidak memiliki aksi apapun saat diklik
         btnRegister.setOnClickListener(v -> {

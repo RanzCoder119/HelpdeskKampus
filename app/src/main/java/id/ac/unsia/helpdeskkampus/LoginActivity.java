@@ -2,9 +2,9 @@ package id.ac.unsia.helpdeskkampus;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -30,14 +30,9 @@ public class LoginActivity extends AppCompatActivity {
         Button btnReset = findViewById(R.id.btn_reset);
         TextView tvToRegister = findViewById(R.id.tv_to_register);
 
-        // Isi Spinner dengan 2 item: Admin dan User
-        ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(
-                this,
-                R.array.status_array,
-                android.R.layout.simple_spinner_item
-        );
-        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
-        spStatus.setAdapter(adapter);
+        // Spinner status: 2 item (Admin dan User) + petunjuk "Pilih status"
+        FormHelper.pasangSpinnerStatus(this, spStatus);
+        FormHelper.pasangTombolMata(etPassword, (ImageView) findViewById(R.id.iv_toggle_password));
 
         btnLogin.setOnClickListener(v -> prosesLogin());
         btnReset.setOnClickListener(v -> {
@@ -56,10 +51,15 @@ public class LoginActivity extends AppCompatActivity {
     private void prosesLogin() {
         String username = etUsername.getText().toString().trim();
         String password = etPassword.getText().toString().trim();
-        String status = spStatus.getSelectedItem().toString();
+        String status = FormHelper.ambilStatus(spStatus); // null jika belum dipilih
 
         if (username.isEmpty() || password.isEmpty()) {
             Toast.makeText(this, "Username dan password wajib diisi!", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        if (status == null) {
+            Toast.makeText(this, "Pilih status terlebih dahulu!", Toast.LENGTH_SHORT).show();
             return;
         }
 

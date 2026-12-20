@@ -35,4 +35,5 @@
     <color name="ic_red_bg">#FEF2F2</color>
     <color name="ic_teal">#14B8A6</color>
     <color name="ic_teal_bg">#F0FDFA</color>
+    <color name="hint_gray">#94A3B8</color>
 </resources>
