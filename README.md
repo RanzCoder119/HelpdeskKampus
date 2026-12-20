@@ -24,7 +24,7 @@
 - **University:** UNSIA - Universitas Siber Asia
 - **Prodi:** PJJ - S1 Informatika
 - **Class:** IF702 Pemrograman Bergerak
-- **Dosen Pengampu:** Riad Sahara, S.Si., M.T.
+- **Dosen Pengampu:** Andi Asvin M. Suradi, S.Kom., M.T.
 
 ---
 
