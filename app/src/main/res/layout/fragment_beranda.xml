@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Beranda: kartu sambutan gradient + grid fitur berwarna + info akses -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="14dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="20dp">
+
+        <!-- Kartu sambutan gradient -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_gradient_header"
+            android:elevation="4dp"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/welcome_greeting"
+                android:textSize="12sp"
+                android:textColor="#B8C7DA" />
+
+            <TextView
+                android:id="@+id/tv_welcome_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Nama Pengguna"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/surface_white" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:id="@+id/tv_user_status"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Status: Admin"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="#DBEAFE" />
+
+                <TextView
+                    android:id="@+id/tv_access_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_badge_pill"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:text="Akses Penuh"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/badge_admin_text" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Info hak akses -->
+        <TextView
+            android:id="@+id/tv_access_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="12dp"
+            android:padding="14dp"
+            android:lineSpacingExtra="3dp"
+            android:textSize="12.5sp"
+            android:textColor="@color/text_secondary"
+            android:text="Informasi Akses" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="10dp"
+            android:text="@string/features_title"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary" />
+
+        <!-- Baris 1: fitur umum (Admin & User) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginEnd="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_blue"
+                    android:src="@drawable/ic_add_ticket"
+                    android:contentDescription="@string/feat_buat_tiket" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_buat_tiket"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_buat_tiket"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_green"
+                    android:src="@drawable/ic_status_check"
+                    android:contentDescription="@string/feat_status_tiket" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_status_tiket"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_status_tiket"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginStart="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_purple"
+                    android:src="@drawable/ic_help"
+                    android:contentDescription="@string/feat_bantuan" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_bantuan"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_bantuan"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Baris 2: fitur khusus Admin -->
+        <LinearLayout
+            android:id="@+id/layout_admin_features"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginEnd="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_orange"
+                    android:src="@drawable/ic_manage_users"
+                    android:contentDescription="@string/feat_kelola_user" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_kelola_user"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_kelola_user"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_red"
+                    android:src="@drawable/ic_report"
+                    android:contentDescription="@string/feat_laporan_sla" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_laporan_sla"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_laporan_sla"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_card"
+                android:padding="14dp"
+                android:layout_marginStart="5dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_icon_circle_teal"
+                    android:src="@drawable/ic_settings"
+                    android:contentDescription="@string/feat_pengaturan" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_fitur_pengaturan"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@null"
+                    android:text="@string/feat_pengaturan"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Catatan pembatasan untuk User -->
+        <TextView
+            android:id="@+id/tv_user_restriction_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="4dp"
+            android:padding="14dp"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/restriction_note"
+            android:textSize="12sp"
+            android:textColor="@color/badge_user_text"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

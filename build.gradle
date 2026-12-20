@@ -1,0 +1,5 @@
+// Android Gradle Plugin 8.7.3 + Gradle 8.11.1 (lihat gradle/wrapper/gradle-wrapper.properties).
+// Kombinasi ini berjalan dengan JDK 17 maupun JDK 21 (JDK bawaan Android Studio versi baru).
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

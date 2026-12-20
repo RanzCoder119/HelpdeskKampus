@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet utama: Biru navy akademik -->
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#152A45</color>
+    <color name="primary_light">#2E5A8F</color>
+    <color name="accent">#F59E0B</color>
+    <color name="accent_dark">#B45309</color>
+    <color name="bg_light">#F1F5FB</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="border_gray">#E2E8F0</color>
+    <color name="badge_admin_bg">#DBEAFE</color>
+    <color name="badge_admin_text">#1E40AF</color>
+    <color name="badge_user_bg">#FEF3C7</color>
+    <color name="badge_user_text">#92400E</color>
+    <!-- Warna kartu status tiket -->
+    <color name="status_diproses_bg">#DBEAFE</color>
+    <color name="status_diproses_text">#1D4ED8</color>
+    <color name="status_menunggu_bg">#FEF3C7</color>
+    <color name="status_menunggu_text">#92400E</color>
+    <color name="status_tinggi_bg">#FEE2E2</color>
+    <color name="status_tinggi_text">#B91C1C</color>
+    <!-- Warna ikon fitur (kartu berwarna) -->
+    <color name="ic_blue">#3B82F6</color>
+    <color name="ic_blue_bg">#EFF6FF</color>
+    <color name="ic_green">#10B981</color>
+    <color name="ic_green_bg">#ECFDF5</color>
+    <color name="ic_purple">#8B5CF6</color>
+    <color name="ic_purple_bg">#F5F3FF</color>
+    <color name="ic_orange">#F59E0B</color>
+    <color name="ic_orange_bg">#FFFBEB</color>
+    <color name="ic_red">#EF4444</color>
+    <color name="ic_red_bg">#FEF2F2</color>
+    <color name="ic_teal">#14B8A6</color>
+    <color name="ic_teal_bg">#F0FDFA</color>
+</resources>

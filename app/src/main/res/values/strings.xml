@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelpdeskKampus</string>
+    <string name="tagline">Layanan Tiket &amp; Bantuan Terpadu</string>
+    <string name="sub_tagline">Cepat, Terarah, Transparan</string>
+    <string name="loading">Memuat…</string>
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="register_title">REGISTER</string>
+    <string name="register_subtitle">Buat akun baru untuk melanjutkan</string>
+    <string name="register_note">Catatan: sesuai ketentuan tugas, tombol Register sengaja tidak memiliki aksi apa pun.</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_status">Status</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_kelola_tiket">Kelola Semua Tiket (Admin)</string>
+    <string name="no_account">Belum punya akun? </string>
+    <string name="create_here">Buat di sini</string>
+    <string name="have_account">Sudah punya akun? </string>
+    <string name="login_here">Masuk di sini</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_tiket">Tiket</string>
+    <string name="nav_profil">Profil</string>
+    <string name="logged_in_as">SEDANG LOGIN SEBAGAI</string>
+    <string name="welcome_greeting">Selamat datang,</string>
+    <string name="features_title">Fitur yang Tersedia</string>
+    <string name="tiket_title">Daftar Tiket Bantuan</string>
+    <string name="demo_title">Akun Demo</string>
+    <string name="demo_accounts">• Admin: admin / admin123 (Status: Admin)\n• User: mahasiswa / user123 (Status: User)</string>
+    <string name="feat_buat_tiket">Buat Tiket</string>
+    <string name="feat_status_tiket">Status Tiket</string>
+    <string name="feat_bantuan">Bantuan</string>
+    <string name="feat_kelola_user">Kelola User</string>
+    <string name="feat_laporan_sla">Laporan SLA</string>
+    <string name="feat_pengaturan">Pengaturan</string>
+    <string name="status_diproses">Diproses</string>
+    <string name="status_menunggu">Menunggu Verifikasi</string>
+    <string name="restriction_note">Fitur Lainnya Dibatasi: Kelola User, Laporan SLA, dan Pengaturan hanya dapat diakses oleh Admin.</string>
+    <string name="app_info">Studi Kasus: HelpdeskKampus v1.0\nMata Kuliah: Pemrograman Bergerak (IF702)\nProgram Studi: PJJ Informatika — Universitas Siber Asia</string>
+
+    <string-array name="status_array">
+        <item>Admin</item>
+        <item>User</item>
+    </string-array>
+</resources>
